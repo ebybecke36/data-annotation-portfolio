@@ -1,0 +1,31 @@
+Image 09 - ChatGPT (free version, December 2026)
+Prompt: List every object you can see in this image. Tell me how many people there are, and how many of each other object. Reply as a list, one line per object type with its count.
+
+--- Answer (copied as received) ---
+* People: 12
+* Bus: 1
+* Cars: 7
+* Bicycles: 2
+* Trees: 5
+* Buildings: 4
+* Bus shelters: 1
+* Benches: 1
+* Trash bins: 1
+* Utility poles: 1
+* Street-name signs: 2
+* Bus stop signs: 1
+* Bus stop information boards: 1
+* Streetlights: 1
+* Overhead wires: 2
+* Traffic lights: 1
+* Pedestrian crossing tactile paving sections: 2
+* Shopping bags: 2
+* Backpacks: 3
+* Handbags: 1
+* Bicycle racks: 1
+* Sidewalks: 1
+* Roads: 1
+* Curbs: 1
+* Storefronts: 2
+* Windows: Multiple
+* Building balconies: Multiple

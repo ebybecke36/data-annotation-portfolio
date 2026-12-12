@@ -1,0 +1,23 @@
+Image 18 - Gemini (free version, December 2026)
+Prompt: List every object you can see in this image. Tell me how many people there are, and how many of each other object. Reply as a list, one line per object type with its count.
+
+--- Answer (copied as received) ---
+* Person: 7
+* Laptop: 5
+* Smartphone: 4
+* Mug: 5
+* Notebook / notepad: 4
+* Pen / marker: 5
+* Water bottle (reusable): 1
+* Water bottle (plastic): 1
+* Office chair: 8
+* Conference table: 1
+* Desk: 2
+* Computer monitor: 3
+* TV / presentation screen: 1
+* Whiteboard: 1
+* Sticky note: 23
+* Potted plant: 4
+* Backpack / bag: 1
+* Glasses (eyeglasses): 1
+* Watch: 1

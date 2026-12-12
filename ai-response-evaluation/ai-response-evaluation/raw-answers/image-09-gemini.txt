@@ -1,0 +1,24 @@
+Image 09 - Gemini (free version, December 2026)
+Prompt: List every object you can see in this image. Tell me how many people there are, and how many of each other object. Reply as a list, one line per object type with its count.
+
+--- Answer (copied as received) ---
+* Person: 12
+* Bus: 1
+* Car: 5
+* Bicycle: 1
+* Bus stop shelter: 1
+* Bench: 1
+* Trash can: 1
+* Utility pole: 1
+* Schedule stand / small post: 1
+* Street sign: 2
+* Bus stop sign: 1
+* Traffic light: 3
+* Backpack: 2
+* Tote bag / shopping bag: 1
+* Smartphone: 1
+* Building: 7
+* Tree: 5
+* Awning / canopy: 1
+* Tactile paving pad: 1
+* Overhead wire: 3
